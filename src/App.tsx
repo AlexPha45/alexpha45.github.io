@@ -35,7 +35,7 @@ function Hero() {
 function Projects() {
   return <section id="projects" className="section site-width" tabIndex={-1} aria-labelledby="projects-heading">
     <SectionHeading number="01" label="Selected work" id="projects-heading" />
-    <div className="project-grid">{projects.map((project, index) => <ProjectCard key={project.id} project={project} featured={index === 0} />)}</div>
+    <div className="project-grid">{projects.map((project) => <ProjectCard key={project.id} project={project} />)}</div>
     <a className="all-projects text-link" href={profile.github} target="_blank" rel="noreferrer">More on GitHub <Icon size={16} /></a>
   </section>
 }

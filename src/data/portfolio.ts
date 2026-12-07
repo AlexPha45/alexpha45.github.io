@@ -11,6 +11,7 @@ export interface Project {
   title: string;
   summary: string;
   tags: string[];
+  image?: { src: string; alt: string };
   highlights: string[];
   links: ResourceLink[];
   note?: string;
@@ -57,6 +58,7 @@ export const profile = {
   resume: '/resume/alexandros-phardis-resume.pdf',
 };
 
+const fundReturnsRepository = 'https://github.com/AlexPha45/breaking-linear-fund-models';
 const numericalRepository = 'https://github.com/AlexPha45/Numerical-Methods-in-Scientific-Computing';
 const trefoilRepository = 'https://github.com/AlexPha45/Canadian-Undergraduate-Mathematics-Conference-2025';
 
@@ -83,8 +85,31 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: 'numerical',
+    id: 'fund-returns',
     number: '02',
+    category: 'Applied statistics · Financial data',
+    year: '2026',
+    title: 'Regression Diagnostics for Fund Returns',
+    summary: 'Analyzed 2021 returns for 16,569 ETFs and mutual funds in R. Regression errors remained uneven after several transformations, and one influential fund reversed the estimated difference in how fees related to returns across fund types.',
+    tags: ['R', 'OLS', 'Model Diagnostics', 'Financial Data'],
+    image: {
+      src: '/images/fund-returns.webp',
+      alt: 'Normal Q–Q plot for the log-assets model. The residuals bend away from the reference line at both tails.',
+    },
+    highlights: [
+      'Compared the baseline model with log, square-root, and Box–Cox alternatives. Uneven residual variance and heavy tails persisted.',
+      'Complete-case filtering retained 36% of eligible ETFs and 68% of eligible mutual funds. Stock and bond allocations were strongly correlated.',
+      'Removing the most influential fund shifted the estimated difference in fee slopes from +0.30 to −2.92 percentage points of return per percentage point of expense ratio.',
+    ],
+    note: 'The study found no stable difference in the fee–return association across fund types. The estimates describe associations within this sample.',
+    links: [
+      { label: 'View code and findings', href: fundReturnsRepository },
+      { label: 'Research poster', href: `${fundReturnsRepository}/blob/main/fund-return-regression-poster.pdf` },
+    ],
+  },
+  {
+    id: 'numerical',
+    number: '03',
     category: 'Directed reading · Scientific computing',
     year: '2026',
     title: 'Numerical Methods in Scientific Computing',
@@ -106,7 +131,7 @@ export const projects: Project[] = [
   },
   {
     id: 'trefoil',
-    number: '03',
+    number: '04',
     category: 'Mathematical research',
     year: '2025',
     title: 'Trefoil Divisibility',
