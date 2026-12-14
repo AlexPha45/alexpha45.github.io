@@ -12,7 +12,7 @@ function Hero() {
         <p className="eyebrow hero-eyebrow"><span className="status-square" /> MATHEMATICS. DATA. CODE.</p>
         <h1 id="hero-heading">ALEXANDROS<br /><span>PHARDIS<span className="accent-dot">.</span></span></h1>
         <p className="hero-lead">Mathematical thinking.<br /><strong>Real-world systems.</strong></p>
-        <p className="hero-description">I’m a Applied Mathematics student at the University of Toronto, turning abstract ideas into useful models, thoughtful software, and better questions.</p>
+        <p className="hero-description">I’m an Applied Mathematics student at the University of Toronto, turning abstract ideas into useful models, thoughtful software, and better questions.</p>
         <div className="hero-actions flex flex-wrap items-center gap-5">
           <a className="button button-primary" href="#projects">Explore projects <Icon name="arrow-down" size={18} /></a>
           <a className="text-link" href={profile.resume} target="_blank" rel="noreferrer">View résumé <Icon size={16} /></a>
