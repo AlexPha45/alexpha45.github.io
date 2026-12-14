@@ -51,7 +51,7 @@ export const profile = {
   name: 'Alexandros Phardis',
   role: 'Mathematics, data & code.',
   location: 'Toronto, Canada',
-  education: 'University of Toronto · B.Sc. Mathematics & Statistics · Expected 2028',
+  education: 'University of Toronto · B.Sc. Applied Mathematics · Expected 2028',
   schoolEmail: 'alexandros.phardis@mail.utoronto.ca',
   github: 'https://github.com/AlexPha45',
   linkedin: 'https://www.linkedin.com/in/alexandros-phardis-b51478344/',
