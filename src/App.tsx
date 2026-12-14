@@ -12,7 +12,7 @@ function Hero() {
         <p className="eyebrow hero-eyebrow"><span className="status-square" /> MATHEMATICS. DATA. CODE.</p>
         <h1 id="hero-heading">ALEXANDROS<br /><span>PHARDIS<span className="accent-dot">.</span></span></h1>
         <p className="hero-lead">Mathematical thinking.<br /><strong>Real-world systems.</strong></p>
-        <p className="hero-description">I’m a Mathematics & Statistics student at the University of Toronto, turning abstract ideas into useful models, thoughtful software, and better questions.</p>
+        <p className="hero-description">I’m a Applied Mathematics student at the University of Toronto, turning abstract ideas into useful models, thoughtful software, and better questions.</p>
         <div className="hero-actions flex flex-wrap items-center gap-5">
           <a className="button button-primary" href="#projects">Explore projects <Icon name="arrow-down" size={18} /></a>
           <a className="text-link" href={profile.resume} target="_blank" rel="noreferrer">View résumé <Icon size={16} /></a>
@@ -25,7 +25,7 @@ function Hero() {
       </div>
     </div>
     <div className="hero-footnote">
-      <p><span className="footnote-label">STUDYING</span>Mathematics & Statistics <span className="muted">@ UofT</span></p>
+      <p><span className="footnote-label">STUDYING</span>Applied Mathematics <span className="muted">@ UofT</span></p>
       <p><span className="footnote-label">PREVIOUSLY</span>Data Science <span className="muted">@ TD</span></p>
       <a href="#projects" className="scroll-cue">A FEW THINGS I’VE WORKED ON <Icon name="arrow-down" size={16} /></a>
     </div>
@@ -59,7 +59,7 @@ function Experience() {
       </article>)}</div>
       <div className="learning-heading reveal"><h3>EDUCATION & COMMUNITY</h3></div>
       <div className="learning-grid">
-        <article className="learning-card reveal"><div className="learning-top"><div className="education-logos"><img className="organization-logo" src="/images/utoronto.webp" alt="University of Toronto" /><img className="organization-logo" src="/images/victoria-college.svg" alt="Victoria College" /></div><span>2024 — 2028</span></div><h4>Mathematics & Statistics</h4><p className="learning-org">University of Toronto · B.Sc.<br />Member of Victoria College</p><p>Building a foundation in probability, analysis, algebra, and scientific computing. Expected graduation: 2028.</p></article>
+        <article className="learning-card reveal"><div className="learning-top"><div className="education-logos"><img className="organization-logo" src="/images/utoronto.webp" alt="University of Toronto" /><img className="organization-logo" src="/images/victoria-college.svg" alt="Victoria College" /></div><span>2024 — 2028</span></div><h4>Applied Mathematics</h4><p className="learning-org">University of Toronto · B.Sc.<br />Member of Victoria College</p><p>Building a foundation in probability, analysis, algebra, and scientific computing. Expected graduation: 2028.</p></article>
         {leadership.map(item => <article className="learning-card reveal" key={item.title}><div className="learning-top"><Icon name="spark" /><span>{item.date}</span></div><h4>{item.title}</h4><p className="learning-org">{item.organization}</p><p>{item.description}</p></article>)}
       </div>
     </div>
