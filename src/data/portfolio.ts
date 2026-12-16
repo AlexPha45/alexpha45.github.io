@@ -61,6 +61,7 @@ export const profile = {
 const fundReturnsRepository = 'https://github.com/AlexPha45/breaking-linear-fund-models';
 const numericalRepository = 'https://github.com/AlexPha45/Numerical-Methods-in-Scientific-Computing';
 const trefoilRepository = 'https://github.com/AlexPha45/Canadian-Undergraduate-Mathematics-Conference-2025';
+const kawasakiRepository = 'https://github.com/AlexPha45/1983-kawasaki-overhaul';
 
 // Keep project claims tied to the linked materials. Evaluation samples and
 // competition constraints are deliberately distinguished from measured results.
@@ -146,6 +147,26 @@ export const projects: Project[] = [
       { label: 'Repository', href: trefoilRepository },
       { label: 'Presentation', href: `${trefoilRepository}/blob/main/CUMC_2025_Presentation%20%289%29.pdf` },
       { label: 'Abstract', href: `${trefoilRepository}/blob/main/CUMC_2025_Presentation_Abstract.pdf` },
+    ],
+  },
+  {
+    id: 'kz440',
+    number: '05',
+    category: 'Mechanical & electrical work',
+    year: '2023 – 2025',
+    title: '1983 Kawasaki KZ440 D5 Overhaul',
+    summary: 'I stripped a belt-drive Kawasaki down to the frame, split the crankcases and rebuilt the twin. My workshop journal follows the bike from a garage full of parts to its first rides after the overhaul.',
+    tags: ['Engine rebuild', 'Electrical wiring', 'Refinishing'],
+    image: { src: '/images/kz440.webp', alt: 'Rebuilt Kawasaki KZ440 with a blue tank, brown quilted seat and silver engine on a black frame.' },
+    highlights: [
+      'Rebuilt the engine and paired carburetors, then rewired the bike from the headlight to the tail light.',
+      'Repainted the tank, refinished the engine in silver enamel and had the frame and rims powder coated.',
+      'Documented 78 workshop entries with photographs, engine recordings and riding clips.',
+    ],
+    note: 'A mechanic handled the brakes and final carburetor tune.',
+    links: [
+      { label: 'View overhaul', href: `${kawasakiRepository}#readme` },
+      { label: 'Photo journal', href: `${kawasakiRepository}/tree/main/journal` },
     ],
   },
 ];

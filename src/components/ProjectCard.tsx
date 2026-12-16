@@ -10,6 +10,7 @@ const illustrationCaptions: Record<string, string> = {
   pokerbots: 'Decisions under uncertainty.',
   numerical: 'Approximating the complex.',
   trefoil: 'Finding structure in the knot.',
+  kz440: 'Back on two wheels.',
 };
 
 export function ProjectCard({ project }: ProjectCardProps) {
