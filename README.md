@@ -1,6 +1,6 @@
 # Alexandros Phardis
 
-[Visit the website](https://alexpha45.github.io/new_portfolio/)
+[Visit the website](https://alexpha45.github.io/)
 
 Open `index.html` directly in a browser to preview the page. No dependencies or build step are required. GitHub Pages serves the root of `main`.
 

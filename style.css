@@ -25,7 +25,9 @@ header a { color: var(--ink) }
 nav, .contact, .links, summary, footer { font: 500 16px/1.55 var(--sans) }
 nav { gap: clamp(24px,3vw,40px) }
 nav a, .contact a { padding-block: 6px }
-.cv { gap: 4px; color: var(--link) }
+.documents { display: inline-flex; align-items: center; gap: 7px; color: var(--link); white-space: nowrap }
+.documents a { color: inherit }
+.cv { gap: 4px }
 svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round }
 .cv svg { width: .84em; stroke-width: 1.55 }
 .solid { fill: currentColor; stroke: none }
@@ -81,8 +83,8 @@ footer { border-block: 1px solid var(--rule) 0; padding: 25px 0 42px; margin-top
   section + section:not(#research) { margin-top: 30px }
 }
 @media (max-width: 540px) {
-  nav { gap: 3.9vw; font-size: 14px }
-  nav a:first-child { display: none }
+  nav { gap: 3vw; font-size: 14px }
+  nav > a:first-child { display: none }
   .contact { justify-content: space-between; gap: 4px; margin-top: 16px }
   .contact a { font-size: 14px }
   .contact svg { width: 16px }
@@ -91,10 +93,15 @@ footer { border-block: 1px solid var(--rule) 0; padding: 25px 0 42px; margin-top
   .dates { display: block; margin-top: 5px }
   .links a + a::before { padding: 0 9px }
 }
-@media (max-width: 374px) {
-  nav { font-size: 13px; gap: 3vw }
+@media (max-width: 450px) {
+  header { position: relative; height: auto; flex-direction: column; align-items: flex-start; padding: 14px 0 6px }
+  nav { width: 100%; justify-content: space-between; margin-top: 6px }
+  nav > a:first-child { display: block }
+  nav .documents { position: absolute; top: 11px; right: 0 }
   .contact svg { display: none }
-  header { height: 60px }
+}
+@media (max-width: 374px) {
+  nav, .contact a { font-size: 13px }
   h1 { font-size: 9.5vw }
 }
 @media print {
