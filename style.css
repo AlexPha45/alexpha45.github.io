@@ -1,0 +1,106 @@
+* { box-sizing: border-box }
+:root {
+  --ink: #171716;
+  --paper: #fdfcf9;
+  --link: #214e88;
+  --rule: #cfcec8;
+  --sans: "Segoe UI", Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  scroll-padding-top: 1.5rem;
+}
+body { margin: auto; width: min(91%, 990px); font: 18px/1.52 Georgia, "Times New Roman", serif }
+a { color: var(--link); text-underline-offset: .18em; text-decoration-thickness: 1px; text-decoration-color: #96a9bf }
+a:hover, summary:hover { color: #0b3368; text-decoration: underline; text-decoration-color: currentColor }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 4px }
+.skip { position: absolute; left: 10px; top: -100px; background: white; padding: .5rem }
+.skip:focus { top: 0 }
+header, footer, nav, .contact, .contact a, .cv, h2, .links { display: flex; align-items: center }
+header, footer { justify-content: space-between; border-bottom: 1px solid var(--rule) }
+header { height: 86px }
+header a, .contact a, .links a, figure a, footer a { text-decoration: none }
+header a { color: var(--ink) }
+.mark { font: bold 34px/1 "Times New Roman", serif; letter-spacing: -.09em; padding-right: 4px }
+.mark:hover { text-decoration: none }
+nav, .contact, .links, summary, footer { font: 500 16px/1.55 var(--sans) }
+nav { gap: clamp(24px,3vw,40px) }
+nav a, .contact a { padding-block: 6px }
+.cv { gap: 4px; color: var(--link) }
+svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round }
+.cv svg { width: .84em; stroke-width: 1.55 }
+.solid { fill: currentColor; stroke: none }
+#intro { display: grid; grid-template-columns: 64% 31%; justify-content: space-between; align-items: center; padding: 65px 0 67px }
+h1, h2, h3 { margin: 0; font-family: "Times New Roman", Times, serif; line-height: 1.15 }
+h1 { font-weight: 400; font-size: clamp(46px,5.75vw,68px); letter-spacing: -.045em; margin-bottom: 22px }
+p { margin: 0; color: #343431 }
+#intro p { font-size: 20px; max-width: 30em; line-height: 1.56; color: #272725 }
+#intro p + p { margin-top: 14px }
+.contact { gap: 27px; flex-wrap: wrap; margin-top: 22px }
+.contact a { gap: 8px }
+figure { margin: 0; text-align: center }
+figure a { display: inline-block; color: #575752 }
+figure img { width: 92%; height: auto; mix-blend-mode: multiply }
+figcaption { margin-top: 10px; font: italic 16px Georgia, serif }
+h2 { font-size: 36px; letter-spacing: -.03em; font-weight: 400; gap: 24px; margin-bottom: 4px }
+h2::after { content: ""; flex: 1; border-top: 1px solid var(--rule) }
+article { display: grid; grid-template-columns: 1fr auto; padding: 25px 0; align-items: baseline; column-gap: 24px }
+article + article { border-top: 1px solid #e5e3dd }
+h3 { font-size: 23px; letter-spacing: -.012em; line-height: 1.23 }
+time, .dates { font: 15px/1.4 var(--sans); font-variant-numeric: tabular-nums; color: #60605e }
+article p, .links, details { grid-column: 1 / -1; margin-top: 8px }
+article p { max-width: 46em }
+.links, summary { font-size: 15px; color: var(--link) }
+.links { flex-wrap: wrap; gap: 5px 0; margin-top: 12px }
+.links a + a::before { content: "·"; display: inline-block; color: #888; padding: 0 13px }
+summary { width: fit-content; cursor: pointer }
+.photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px }
+.photos img { width: 100%; aspect-ratio: 1.5; object-fit: cover }
+section + section:not(#research) { margin-top: 42px }
+footer { border-block: 1px solid var(--rule) 0; padding: 25px 0 42px; margin-top: 42px; flex-wrap: wrap; gap: 12px; font-size: 15px }
+@media (max-width: 910px) {
+  body { font-size: 17px }
+  #intro p { font-size: 18px }
+  .contact { gap: 4px 19px }
+  .contact a { gap: 5px; font-size: 15px }
+  #intro { padding: 48px 0 }
+}
+@media (max-width: 740px) {
+  body { width: 88% }
+  header { height: 70px }
+  .mark { font-size: 28px }
+  nav { font-size: 15px; gap: 18px }
+  #intro { display: block; padding: 38px 0 42px }
+  h1 { font-size: clamp(35px,9.6vw,55px); margin-bottom: 18px }
+  #intro p { max-width: none }
+  figure { margin: 32px auto 0; width: min(50%,204px) }
+  figcaption { font-size: 14px; margin-top: 6px }
+  h2 { font-size: clamp(25px,6.7vw,32px); gap: 14px }
+  h3 { font-size: 21px }
+  article { padding: 20px 0; column-gap: 14px }
+  time, .dates { font-size: 14px }
+  section + section:not(#research) { margin-top: 30px }
+}
+@media (max-width: 540px) {
+  nav { gap: 3.9vw; font-size: 14px }
+  nav a:first-child { display: none }
+  .contact { justify-content: space-between; gap: 4px; margin-top: 16px }
+  .contact a { font-size: 14px }
+  .contact svg { width: 16px }
+  .photos { grid-template-columns: 1fr }
+  #experience article { display: block }
+  .dates { display: block; margin-top: 5px }
+  .links a + a::before { padding: 0 9px }
+}
+@media (max-width: 374px) {
+  nav { font-size: 13px; gap: 3vw }
+  .contact svg { display: none }
+  header { height: 60px }
+  h1 { font-size: 9.5vw }
+}
+@media print {
+  header, footer, .contact, details { display: none }
+  body { width: 100%; font-size: 11pt }
+  article { break-inside: avoid }
+  h2 { break-after: avoid }
+  #intro { padding: 0 0 2em }
+}
