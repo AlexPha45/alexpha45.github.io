@@ -31,7 +31,7 @@ nav a, .contact a { padding-block: 6px }
 svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round }
 .cv svg { width: .84em; stroke-width: 1.55 }
 .solid { fill: currentColor; stroke: none }
-#intro { display: grid; grid-template-columns: minmax(410px, 53%) 1fr; gap: 4%; align-items: center; padding: 65px 0 67px }
+#intro { display: grid; grid-template-columns: minmax(410px, 59%) 1fr; gap: 2%; align-items: end; padding: 65px 0 67px }
 h1, h2, h3 { margin: 0; font-family: "Times New Roman", Times, serif; line-height: 1.15 }
 h1 { font-weight: 400; font-size: clamp(46px,5.75vw,68px); letter-spacing: -.045em; margin-bottom: 22px }
 p { margin: 0; color: #343431 }
@@ -71,7 +71,7 @@ footer { border-block: 1px solid var(--rule) 0; padding: 25px 0 42px; margin-top
   #intro { display: block; padding: 38px 0 42px }
   h1 { font-size: clamp(35px,9.6vw,55px); margin-bottom: 18px }
   #intro p { max-width: none }
-  .intro-photo { width: calc(100% / .88); margin: 28px 0 0 calc(-6% / .88) }
+  .intro-photo { margin-top: 28px }
   h2 { font-size: clamp(25px,6.7vw,32px); gap: 14px }
   h3 { font-size: 21px }
   article { padding: 20px 0; column-gap: 14px }
