@@ -56,6 +56,9 @@ summary { width: fit-content; cursor: pointer }
 .photos img { width: 100%; aspect-ratio: 1.5; object-fit: cover }
 section + section:not(#research) { margin-top: 42px }
 footer { border-block: 1px solid var(--rule) 0; padding: 25px 0 42px; margin-top: 42px; flex-wrap: wrap; gap: 12px; font-size: 15px }
+@media screen and (width > 740px) {
+  .intro-photo { align-self: center }
+}
 @media (max-width: 910px) {
   body { font-size: 17px }
   #intro p { font-size: 18px }
