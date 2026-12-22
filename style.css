@@ -18,7 +18,7 @@ a:hover, summary:hover { color: #0b3368; text-decoration: underline; text-decora
 header, footer, nav, .contact, .contact a, .cv, h2, .links { display: flex; align-items: center }
 header, footer { justify-content: space-between; border-bottom: 1px solid var(--rule) }
 header { height: 86px }
-header a, .contact a, .links a, figure a, footer a { text-decoration: none }
+header a, .contact a, .links a, footer a { text-decoration: none }
 header a { color: var(--ink) }
 .mark { font: bold 34px/1 "Times New Roman", serif; letter-spacing: -.09em; padding-right: 4px }
 .mark:hover { text-decoration: none }
@@ -39,10 +39,7 @@ p { margin: 0; color: #343431 }
 #intro p + p { margin-top: 14px }
 .contact { gap: 27px; flex-wrap: wrap; margin-top: 22px }
 .contact a { gap: 8px }
-figure { margin: 0; text-align: center }
-figure a { display: inline-block; color: #575752 }
-figure img { width: 92%; height: auto; mix-blend-mode: multiply }
-figcaption { margin-top: 10px; font: italic 16px Georgia, serif }
+.intro-photo { display: block; width: 100%; height: auto }
 h2 { font-size: 36px; letter-spacing: -.03em; font-weight: 400; gap: 24px; margin-bottom: 4px }
 h2::after { content: ""; flex: 1; border-top: 1px solid var(--rule) }
 article { display: grid; grid-template-columns: 1fr auto; padding: 25px 0; align-items: baseline; column-gap: 24px }
@@ -74,8 +71,7 @@ footer { border-block: 1px solid var(--rule) 0; padding: 25px 0 42px; margin-top
   #intro { display: block; padding: 38px 0 42px }
   h1 { font-size: clamp(35px,9.6vw,55px); margin-bottom: 18px }
   #intro p { max-width: none }
-  figure { margin: 32px auto 0; width: min(50%,204px) }
-  figcaption { font-size: 14px; margin-top: 6px }
+  .intro-photo { margin: 28px auto 0; max-width: 420px }
   h2 { font-size: clamp(25px,6.7vw,32px); gap: 14px }
   h3 { font-size: 21px }
   article { padding: 20px 0; column-gap: 14px }
